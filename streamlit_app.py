@@ -3,7 +3,7 @@ from langchain_openai import OpenAI
 
 st.title( '🦜🔗 Aplicación de inicio rápido' ) 
 
-openai_api_key = st.sidebar.text_input( 'Clave API de OpenAI' ) 
+openai_api_key = st.secrets["OPENAI_API_KEY"]
 
 def  generate_response ( input_text ): 
   llm = OpenAI(temperature= 0.7 , openai_api_key=openai_api_key) 
