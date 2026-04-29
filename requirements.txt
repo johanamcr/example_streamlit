@@ -1,3 +1,4 @@
-Streamlit 
-OpenAI 
-Langchain
+streamlit
+langchain
+langchain-openai
+openai
